@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-fungenerators-random-facts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Facts API: REST, JSON/XML/JSONP, on-this-day, random, keyword search.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-fungenerators-random-facts",
